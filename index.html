@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0a">
+  <meta name="description" content="«Княжна» — студия танца и фитнеса в Шуе. Выбери направление и подготовь запрос на пробное занятие.">
+  <title>Княжна — студия танца и фитнеса в Шуе</title>
+  <link rel="icon" href="assets/crown.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/firasansextracondensed-900-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script src="main.js?v=2" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="Княжна — к началу">
+        <img src="assets/crown.svg" alt="" width="42" height="32">
+        <span>КНЯЖНА<small>Студия танца и фитнеса</small></span>
+      </a>
+      <nav class="nav" aria-label="Разделы сайта">
+        <a href="#directions">Направления</a><a href="#studio">О студии</a><a href="#faq">Вопросы</a><a href="#contacts">Контакты</a>
+      </nav>
+      <a class="button button-outline header-cta" href="#request">Пробное занятие</a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero" data-parallax aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-fallback"></div>
+        <img class="hero-image" src="assets/motion.webp" alt="" fetchpriority="high" width="1536" height="1024">
+        <div class="hero-shade"></div>
+        <div class="diamond diamond-one"></div><div class="diamond diamond-two"></div><div class="diamond diamond-three"></div>
+      </div>
+      <div class="shell hero-content">
+        <p class="location"><span aria-hidden="true"></span> Шуя, ул. Малахия Белова, 15</p>
+        <h1 id="hero-title">Танец и<br><em>фитнес в Шуе</em></h1>
+        <p class="hero-text">От первых танцев в игре до выступлений на сцене. Найди своё занятие в «Княжне».</p>
+        <div class="hero-actions">
+          <a class="button button-yellow" href="#request">Подготовить запрос</a>
+          <a class="plain-link" href="#directions">Смотреть направления</a>
+        </div>
+      </div>
+      <div class="shell hero-bottom">
+        <span class="art-caption">Иллюстрация</span>
+        <button class="motion-button" id="motion" type="button" hidden aria-label="Удар в ритм">
+          <img src="assets/crown.svg" alt="" width="27" height="21"> Удар в ритм
+        </button>
+      </div>
+    </section>
+    <div class="shell quick-nav" aria-label="Быстрые ссылки">
+      <a href="#little">Для малышей <span>2,5–5 лет</span></a>
+      <a href="#directions">Танцы и фитнес <span>Детям и подросткам</span></a>
+      <a href="#first">Первое занятие <span>Как начать</span></a>
+    </div>
+
+    <section class="directions section-space" id="directions" aria-labelledby="directions-title">
+      <div class="shell">
+        <div class="section-top">
+          <h2 id="directions-title">Выбери<br>направление</h2>
+          <p>Посмотри, с чего можно начать. Если подходящей группы в списке нет, спроси о ней в запросе на пробное занятие.</p>
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="Фильтр по возрасту" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button type="button" data-filter="little" aria-pressed="false">2,5–5 лет</button>
+          <button type="button" data-filter="children" aria-pressed="false">Старше 5 лет</button>
+          <button type="button" data-filter="teen" aria-pressed="false">Подростки</button>
+          <button type="button" data-filter="adult" aria-pressed="false">Взрослые</button>
+        </div>
+        <p class="sr-only" id="filter-status" role="status"></p>
+        <div class="direction-list" id="direction-list">
+          <article class="direction" data-tilt>
+            <div class="card-media"><img src="assets/little.webp" loading="lazy" decoding="async" width="397" height="800" alt=""><span>Иллюстрация</span></div>
+            <div class="card-info"><p class="detail">Для малышей от 2,5 до 5 лет</p><h3>Танцы + детский фитнес</h3><p>Первые движения под музыку в бережном игровом формате.</p></div>
+            <a class="button button-outline choose" href="#request" data-choice="little" aria-label="Выбрать танцы и детский фитнес">Выбрать</a>
+          </article>
+          <article class="direction" data-tilt>
+            <div class="card-media"><img src="assets/dance.webp" loading="lazy" decoding="async" width="397" height="800" alt=""><span>Иллюстрация</span></div>
+            <div class="card-info"><p class="detail">Для детей</p><h3>Танцы</h3><p>Репетиции в зале и возможность выступать на конкурсах и фестивалях.</p></div>
+            <a class="button button-outline choose" href="#request" data-choice="dance" aria-label="Выбрать танцы для детей">Выбрать</a>
+          </article>
+          <article class="direction" data-tilt>
+            <div class="card-media"><img src="assets/fitness.webp" loading="lazy" decoding="async" width="397" height="800" alt=""><span>Иллюстрация</span></div>
+            <div class="card-info"><p class="detail">Для детей и подростков</p><h3>Бережный фитнес</h3><p>Занятия с Верой, тренером по бережному фитнесу и оздоровлению.</p></div>
+            <a class="button button-outline choose" href="#request" data-choice="fitness" aria-label="Выбрать бережный фитнес">Выбрать</a>
+          </article>
+        </div>
+        <div id="catalog-empty" class="catalog-empty" hidden>
+          <h3>Уточни, есть ли группа для твоего возраста</h3>
+          <p>Подготовим общий вопрос, чтобы узнать о занятиях и времени.</p>
+          <a class="button button-yellow" href="#request" id="filter-request">Подготовить запрос</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="studio section-space" id="studio" aria-labelledby="studio-title">
+      <div class="shell">
+        <div class="stage-feature" data-parallax>
+          <img class="stage-image" src="assets/stage.webp" loading="lazy" decoding="async" width="1536" height="1024" alt="">
+          <div class="stage-content"><h2 id="studio-title">Из зала<br><em>на сцену</em></h2><p>В «Княжне» дети разучивают танцы в зале и выступают на конкурсах и фестивалях.</p></div>
+          <span class="stage-caption">Иллюстрация выступления</span>
+        </div>
+        <div class="studio-grid">
+          <article class="studio-card studio-card-gold" id="little">
+            <div class="age-range" aria-hidden="true">2,5–5</div>
+            <div><h3>Первые шаги под музыку</h3><p>Для детей от 2,5 до 5 лет танцы и фитнес соединены в одном занятии. Движения осваивают в игре.</p><a class="plain-link" href="#request" data-choice="little">Узнать о занятии</a></div>
+          </article>
+          <article class="studio-card trainer-card">
+            <div class="trainer-mark" aria-hidden="true"><img src="assets/crown.svg" alt="" width="44" height="34"></div>
+            <div><h3>Вера</h3><p>Тренер по бережному фитнесу и оздоровлению. Работает с детьми и подростками.</p><a class="plain-link" href="#request" data-choice="fitness">Узнать о фитнесе</a></div>
+          </article>
+          <div class="crown-card" data-tilt>
+            <div class="crown-depth" aria-hidden="true">
+              <div class="crown-orbit"></div><div class="crown-object">
+                <img src="assets/crown.svg" alt="" width="248" height="190"><img src="assets/crown.svg" alt="" width="248" height="190"><img src="assets/crown.svg" alt="" width="248" height="190"><img src="assets/crown.svg" alt="" width="248" height="190">
+              </div>
+            </div>
+            <button type="button" class="button button-outline crown-spin" id="crown-spin" hidden>Повернуть корону</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="first section-space" id="first" aria-labelledby="first-title">
+      <div class="shell">
+        <div class="section-top"><h2 id="first-title">С чего<br>начать</h2><p>Пробное занятие поможет понять, подходит ли тебе направление. Уточни время и условия до визита.</p></div>
+        <ol class="visit-steps">
+          <li><span>01</span><h3>Выбери занятие</h3><p>Начни с направления или спроси, какая группа подходит по возрасту.</p></li>
+          <li><span>02</span><h3>Уточни детали</h3><p>Спроси про расписание, стоимость и что взять на первое занятие.</p></li>
+          <li><span>03</span><h3>Найди студию</h3><p>Шуя, ул. Малахия Белова, 15, 3-й этаж.</p><a class="plain-link" href="#contacts">К адресу студии</a></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="request section-space" id="request" aria-labelledby="request-title">
+      <div class="shell request-inner">
+        <div class="request-intro">
+          <h2 id="request-title" tabindex="-1">Первое<br>занятие</h2>
+          <p>Выбери направление и скопируй готовый текст, чтобы спросить о пробном занятии.</p>
+        </div>
+        <form class="request-form" id="request-form">
+          <div class="form-pair">
+            <label>Для кого
+              <select id="audience" name="audience">
+                <option value="all">Любой возраст</option>
+                <option value="little">Для ребёнка 2,5–5 лет</option>
+                <option value="children">Для ребёнка старше 5 лет</option>
+                <option value="teen">Для подростка</option>
+                <option value="adult">Для взрослого</option>
+              </select>
+            </label>
+            <label>Направление
+              <select id="direction" name="direction">
+                <option value="general">Общий вопрос</option>
+                <option value="little">Танцы + детский фитнес</option>
+                <option value="dance">Танцы для детей</option>
+                <option value="fitness">Бережный фитнес</option>
+              </select>
+            </label>
+          </div>
+          <p class="empty" id="empty" role="status" hidden>Для этого возраста направление пока не указано. Можно скопировать общий вопрос и уточнить варианты в студии.</p>
+          <fieldset class="request-details">
+            <legend>Что уточнить</legend>
+            <label><input id="ask-schedule" type="checkbox"> Расписание и стоимость</label>
+            <label><input id="ask-kit" type="checkbox"> Что взять с собой</label>
+          </fieldset>
+          <label for="message">Твой запрос</label>
+          <textarea id="message" rows="4" readonly>Здравствуйте! Хочу узнать о пробном занятии в студии «Княжна». Подскажите, пожалуйста, какие направления доступны и когда можно прийти?</textarea>
+          <div class="form-actions"><button type="button" class="button button-yellow" id="copy">Скопировать запрос</button><button type="reset" class="button button-reset">Сбросить</button></div>
+          <p class="feedback" id="feedback" role="status" aria-atomic="true"></p>
+          <noscript><p>Включи JavaScript для выбора направления или выдели и скопируй общий запрос вручную.</p></noscript>
+        </form>
+      </div>
+    </section>
+    <section class="faq section-space" id="faq" aria-labelledby="faq-title">
+      <div class="shell faq-inner">
+        <div><h2 id="faq-title">Частые<br><em>вопросы</em></h2></div>
+        <div class="faq-list">
+          <details><summary>С какого возраста можно прийти?</summary><p>«Танцы + детский фитнес» рассчитаны на детей от 2,5 до 5 лет. Для детей постарше можно спросить про танцы или бережный фитнес.</p></details>
+          <details><summary>Как узнать расписание и стоимость?</summary><p>Уточни свободные места, время и стоимость пробного занятия в студии. Можно добавить этот вопрос к готовому запросу.</p><a class="plain-link" href="#request" data-question="schedule">Добавить в запрос</a></details>
+          <details><summary>Что взять на пробное занятие?</summary><p>Спроси про одежду, обувь и всё, что понадобится для выбранного направления.</p><a class="plain-link" href="#request" data-question="kit">Добавить в запрос</a></details>
+          <details><summary>Где проходят занятия?</summary><p>Студия находится в Шуе на ул. Малахия Белова, 15, на 3-м этаже.</p><a class="plain-link" href="#contacts">Посмотреть адрес</a></details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer" id="contacts">
+    <div class="shell footer-inner">
+      <div><h2>До встречи<br>в «Княжне»</h2><address>Шуя, ул. Малахия Белова, 15, 3-й этаж</address><a class="button button-yellow" href="#request">Подготовить запрос</a></div>
+      <img class="footer-crown" src="assets/crown.svg" alt="" width="320" height="246">
+    </div>
+    <div class="shell footer-bottom"><a class="brand" href="#top" aria-label="Княжна — к началу"><img src="assets/crown.svg" alt="" width="42" height="32"><span>КНЯЖНА<small>Студия танца и фитнеса</small></span></a><a class="plain-link" href="#top">Наверх</a></div>
+  </footer>
+</body>
+</html>
