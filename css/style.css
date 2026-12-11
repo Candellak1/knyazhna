@@ -4,6 +4,12 @@
 @font-face { font-family: Golos; src: url("../assets/golos-text-cyrillic.woff2") format("woff2"); font-weight: 400 900; font-display: swap; unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
 @font-face { font-family: Golos; src: url("../assets/golos-text-latin.woff2") format("woff2"); font-weight: 400 900; font-display: swap; unicode-range: U+0000-00FF, U+2000-206F; }
 
+/* Intro (Fontfabric) — шрифт заголовков по просьбе клиента.
+   Файлы шрифта кладутся в assets/: intro-black.woff2 (и при желании intro-black.woff).
+   Intro примерно в 1,5 раза шире прежнего узкого шрифта, size-adjust выравнивает ширину,
+   поэтому вёрстка заголовков не ломается. Пока файла нет, работает Fira Display. */
+@font-face { font-family: Intro; src: url("../assets/intro-black.woff2") format("woff2"), url("../assets/intro-black.woff") format("woff"); font-weight: 900; font-display: swap; size-adjust: 74%; }
+
 /* ============ Токены ============ */
 :root {
   color-scheme: dark;
@@ -17,7 +23,7 @@
   --gold: #e7b40c;
   --cream: #f6eed2;
   --muted: #c9b983;
-  --display: "Fira Display", "Arial Narrow", Impact, sans-serif;
+  --display: Intro, "Fira Display", "Arial Narrow", Impact, sans-serif;
   --body: Golos, "Segoe UI", Arial, sans-serif;
   --gutter: clamp(16px, 4.6vw, 72px);
   --radius: clamp(18px, 2.4vw, 32px);
